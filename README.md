@@ -28,7 +28,7 @@
 <tr>
 <td width="58%" valign="top">
 <br/>
-Second-year CSE undergraduate building at the intersection of computer vision and applied machine learning, based in Tamil Nadu, India. Currently on the hunt for an AI/ML internship — and doing the hunting the direct way: calls, walk-ins, and a portfolio that proves the work.
+Third-year CSE undergraduate building at the intersection of computer vision and applied machine learning, based in Tamil Nadu, India. Currently on the hunt for an AI/ML internship — and doing the hunting the direct way: calls, walk-ins, and a portfolio that proves the work.
 
 <br/>
 yamlrole:        AI / ML Engineer, Full-Stack Developer
